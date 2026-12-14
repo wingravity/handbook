@@ -280,7 +280,7 @@ function docView(page) {
 <main class="wrap doc${aside ? "" : " solo"}">
   ${aside}
   <article>
-    <div class="eyebrow">${esc(section?.title ?? "Wingravity")}</div>
+    ${aside ? "" : `<div class="eyebrow">${esc(section?.title ?? "Wingravity")}</div>`}
     <h1>${esc(page.title)}</h1>
     ${page.lede ? `<p class="lede">${inline(page.lede, page)}</p>` : ""}
     <div class="prose">
